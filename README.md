@@ -112,7 +112,7 @@ const virti = {
 <img src="https://streak-stats.demolab.com?user=virtiijain&theme=rose-pine-dawn&hide_border=true&border_radius=12&date_format=j%20M%20Y&ring=f9a8d4&fire=f9a8d4&currStreakLabel=7c9cf5" width="100%" />
 </td>
 <td width="50%" align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=virtiijain&bg_color=fffaf3&color=575279&line=f9a8d4&point=7c9cf5&area=true&area_color=fbcfe8&hide_border=true&hide_title=true&radius=12" width="100%" />
+<img src="https://virti-activity-graph.vercel.app/graph?username=virtiijain&bg_color=fffaf3&color=575279&line=f9a8d4&point=7c9cf5&area=true&area_color=fbcfe8&hide_border=true&hide_title=true&radius=12" width="100%" />
 </td>
 </tr>
 </table>
