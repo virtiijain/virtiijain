@@ -22,7 +22,7 @@
 ```ts
 const virti = {
   role         : "Web & Mobile App Developer",
-  experience   : "1.5+ years · 18+ production products delivered",
+  experience   : "2.5+ years · 18+ production products delivered",
   currently    : {
     fullTime   : "Developer at a software company",
     freelance  : "Building end-to-end web & mobile products for clients",
